@@ -1,0 +1,64 @@
+{
+  "alfredtheme" : {
+    "result" : {
+      "textSpacing" : 5,
+      "subtext" : {
+        "size" : 12,
+        "colorSelected" : "#D8DEE9FF",
+        "font" : "System",
+        "color" : "#D8DEE999"
+      },
+      "shortcut" : {
+        "size" : 16,
+        "colorSelected" : "#D8DEE9FF",
+        "font" : "System",
+        "color" : "#D8DEE9FF"
+      },
+      "backgroundSelected" : "#4C566AFF",
+      "text" : {
+        "size" : 18,
+        "colorSelected" : "#88C0D0FF",
+        "font" : "System",
+        "color" : "#D8DEE9DD"
+      },
+      "iconPaddingHorizontal" : 7,
+      "roundness" : 8,
+      "paddingVertical" : 8,
+      "iconSize" : 40
+    },
+    "search" : {
+      "backgroundSelected" : "#2E3440FF",
+      "paddingHorizontal" : 7,
+      "spacing" : 9,
+      "text" : {
+        "size" : 36,
+        "colorSelected" : "#B46EADFF",
+        "font" : "System Light",
+        "color" : "#E1E1E2FF"
+      },
+      "background" : "#2E3440FF",
+      "roundness" : 8,
+      "paddingVertical" : 5
+    },
+    "window" : {
+      "color" : "#2E3440FF",
+      "paddingHorizontal" : 9,
+      "width" : 700,
+      "borderPadding" : 0,
+      "borderColor" : "#2E3440FF",
+      "blur" : 0,
+      "roundness" : 15,
+      "paddingVertical" : 9
+    },
+    "credit" : "Arvid Gansäuer",
+    "separator" : {
+      "color" : "#2E3440FF",
+      "thickness" : 0
+    },
+    "scrollbar" : {
+      "color" : "#81AFC1FF",
+      "thickness" : 2
+    },
+    "name" : "Nord"
+  }
+}
